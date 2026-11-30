@@ -1,8 +1,8 @@
 {
   "scholar_id": "MpKhKEUAAAAJ",
-  "updated": "2026-11-26",
-  "total": 44,
-  "since_2021": 44,
+  "updated": "2026-11-29",
+  "total": 45,
+  "since_2021": 45,
   "h_index": 4,
   "h_index_5y": 4,
   "i10_index": 2,
@@ -11,7 +11,7 @@
     "2021": 1,
     "2024": 7,
     "2025": 17,
-    "2026": 19
+    "2026": 20
   },
   "papers": [
     {
@@ -39,13 +39,13 @@
     {
       "title": "Traffic sign recognition and auditory alert system for sri lankan drivers using deep-learning",
       "year": "2024",
-      "cites": 6,
+      "cites": 7,
       "scholar_id": "MpKhKEUAAAAJ:_FxGoFyzp5QC",
       "category": "Computer Vision",
       "cites_by_year": {
         "2024": 1,
         "2025": 4,
-        "2026": 1
+        "2026": 2
       }
     },
     {
