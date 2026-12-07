@@ -97,11 +97,17 @@ jobs:
           working_directory: output
       - name: Use compiled CV for the download link
         run: cp output/Thayananthan_CV.pdf assets/pdf/Thayananthan_CV.pdf
+      # Optional: when the newest ImageMagick release has no download yet (404),
+      # these two steps are skipped and "Install and Build" installs it with apt.
       - name: Setup ImageMagick 🖼️
+        id: imagemagick
+        continue-on-error: true
         uses: mfinelli/setup-imagemagick@v8
         with:
           install-libfuse2: false
       - name: Unpack ImageMagick (no FUSE or apt needed)
+        if: steps.imagemagick.outcome == 'success'
+        continue-on-error: true
         run: |
           cd "$RUNNER_TEMP"
           "$(command -v magick)" --appimage-extract >/dev/null
