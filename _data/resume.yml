@@ -305,6 +305,12 @@ projects:
       - "Automatic billing system for a Sri Lankan pastry shop"
 
 professional:
+  - name: "Center for Teaching and Learning, University of Georgia"
+    position: "GradTeach Certificate"
+    startDate: "2026"
+    endDate: "2026"
+    summary: "Non-credit program in the science of learning, the learning environment and foundational teaching practices; built teaching-portfolio artifacts, including a lesson plan and course learning outcomes grounded in student-centered learning."
+
   - name: "Elsevier Researcher Academy"
     position: "Peer Review Certification — 3 courses, 14 hours"
     startDate: "2026"
