@@ -3,9 +3,19 @@ layout: page
 permalink: /teaching/
 title: Teaching
 social: true # includes social icons at the bottom of the page
-description: Instructor of record, course development, laboratory instruction, and research mentoring.
+description: Four years as a full-time lecturer, eight courses as instructor of record, seven new course modules, and 15 supervised student projects.
 nav: true
-nav_order: 4
+nav_order: 3
+---
+
+## Teaching Philosophy and Materials
+
+My teaching is **student-centered**: students learn engineering by doing it, explaining it, and testing their own ideas.
+
+- **Teaching philosophy:** provided on request. Please [email me](mailto:theva@uga.edu?subject=Teaching%20philosophy%20request).
+- **Sample lesson plan:** [Selecting Object Detection Models for Agriculture (PDF)]({{ '/assets/pdf/Sample_Lesson_Plan_GradTeach.pdf' | relative_url }}). An 80-minute active-learning class that I prepared for the GradTeach Certificate course at the University of Georgia. Students compare two models, choose one for a farm task, and defend the choice.
+- **Course development:** I designed seven course modules, with lesson plans, at Uva Wellassa University. See [Course Development](#course-development).
+
 ---
 
 ## Instructor of Record
@@ -53,7 +63,7 @@ Sole instructor for eight undergraduate courses (18 credit hours) across four ac
 
 ## Research Mentoring
 
-**Undergraduate and visiting researchers**, Sensing and Automation in Agri-Systems (SAAS) Lab, 2024–present. Six students mentored to date across Mississippi State University and the University of Georgia, including a Harper Adams University (UK) exchange student hosted by MSU's Agricultural Autonomy Institute and a visiting summer researcher through UGA's [SUROE](https://engineering.uga.edu/research/undergraduate-research-opportunities/suroe/) program. Topics include computer vision for the robotic cotton picker, a UR5e base platform for the Husky mobile robot, end-effector task design, and actuation design for a plant surgical robot.
+**Undergraduate and visiting researchers**, Sensing and Automation in Agri-Systems (SAAS) Lab, 2024–present. Six students mentored to date across Mississippi State University and the University of Georgia, including a Harper Adams University (UK) exchange student hosted by MSU's Agricultural Autonomy Institute and a visiting summer researcher through UGA's [SUROE](https://engineering.uga.edu/research/undergraduate-research-opportunities/suroe/) program. Topics include computer vision, robot platform design, and actuation.
 
 **Undergraduate final-year research projects**, Uva Wellassa University, 2019–2022. Supervised 15 projects; twelve produced peer-reviewed conference papers. Selected topics:
 
@@ -66,14 +76,15 @@ Sole instructor for eight undergraduate courses (18 credit hours) across four ac
 
 **Student support roles**, Uva Wellassa University:
 
-- Student Counselor, Faculty of Applied Sciences (2022–2023), following a 40-hour Psychological Counselling Program
-- Academic Sub-Warden, university residence halls (2019–2023)
-- Student Mentor, Faculty of Applied Sciences (2019–2023)
+- Student Counselor, Faculty of Applied Sciences (2022), following a 40-hour Psychological Counselling Program
+- Academic Sub-Warden, university residence halls (2019–2022)
+- Student Mentor, Faculty of Applied Sciences (2019–2022)
 
 ---
 
 ## Teaching Preparation
 
+- **GradTeach Certificate**, Center for Teaching and Learning, University of Georgia (2026). Non-credit program in the science of learning, the learning environment, and foundational teaching practices.
 - **Preparing Future Faculty Program**, Mississippi State University (2024–2025)
 - **Certified Teaching Assistant, Level 2/3**, Mississippi State University (2024)
 - **Workshop: Online Teaching Tools and Methods for Effective Teaching and Assessment**, Uva Wellassa University (2020)
@@ -81,6 +92,6 @@ Sole instructor for eight undergraduate courses (18 credit hours) across four ac
 
 ---
 
-## Courses Prepared to Teach
+## Areas Prepared to Teach
 
 Introduction to Robotics and Mechatronics · Computer Vision for Agricultural and Biological Systems · Artificial Intelligence for Agricultural and Biological Engineering · Deep Learning for Agricultural Robotics and Autonomous Systems (graduate) · IoT and Embedded Systems for Smart Agriculture · Sensors and Bioinstrumentation · Machine Learning Applications in Agriculture · Agricultural Automation and Precision Agriculture · Intelligent Systems

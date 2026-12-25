@@ -1,0 +1,10 @@
+{% comment %} Adds up the "Journal Reviewer — N reviews completed" entries in _data/resume.yml, so the totals follow the CV. {% endcomment %}
+{%- assign review_count = 0 -%}
+{%- assign review_journals = 0 -%}
+{%- for item in site.data.resume.volunteer -%}
+  {%- if item.position contains 'Journal Reviewer — ' -%}
+    {%- assign n = item.position | split: '— ' | last | split: ' ' | first | plus: 0 -%}
+    {%- assign review_count = review_count | plus: n -%}
+    {%- assign review_journals = review_journals | plus: 1 -%}
+  {%- endif -%}
+{%- endfor -%}

@@ -1,0 +1,25 @@
+{% include review_totals.liquid %}
+<dl class="profile-facts">
+  {% if site.data.citations.total %}
+    <div>
+      <dt>Citations</dt>
+      <dd>
+        <a href="{{ '/publications/' | relative_url }}">{{ site.data.citations.total }}</a>
+      </dd>
+    </div>
+  {% endif %}
+  <div>
+    <dt>Courses taught</dt>
+    <dd><a href="{{ '/teaching/' | relative_url }}">8</a></dd>
+  </div>
+  <div>
+    <dt>Student projects supervised</dt>
+    <dd><a href="{{ '/teaching/#research-mentoring' | relative_url }}">15</a></dd>
+  </div>
+  <div>
+    <dt>Peer reviews completed</dt>
+    <dd>
+      <a href="{{ '/cv/' | relative_url }}">{{ review_count }}</a>
+    </dd>
+  </div>
+</dl>

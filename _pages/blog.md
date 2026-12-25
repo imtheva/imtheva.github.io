@@ -2,8 +2,7 @@
 layout: default
 permalink: /blog/
 title: Blog
-nav: true
-nav_order: 1
+nav: false
 social: true # includes social icons at the bottom of the page
 pagination:
   enabled: true

@@ -64,7 +64,7 @@
   <meta property="og:locale" content="{{ site.lang }}">
 
   <!-- Twitter card -->
-  <meta name="twitter:card" content="summary">
+  <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="{% if page.title %}{{ page.title }}{% else %}{{ title }}{% endif %}">
   <meta name="twitter:description" content="{% if page.description %}{{ page.description }}{% else %}{{ site.description }}{% endif %}">
   {% if page.og_image or site.og_image %}
@@ -226,22 +226,33 @@
     {% endcase %}
   {% endfor %}
 
+  {% assign schema_description = page.description | default: site.description | strip_html | strip_newlines | strip %}
   <script type="application/ld+json">
+    {% if page.url == '/' %}
     {
-        "author":
-        {
-            "@type": "Person",
-            "name": "{{ author_name }}"
-        },
-        "url": "{{ page.url | prepend: site.baseurl | prepend: site.url }}",
-        "@type": "{% if is_blog_post %}BlogPosting{% else %}WebSite{% endif %}",
-        "description": "{% if page.description %}{{ page.description }}{% else if site.description %}{{ site.description }}{% endif %}",
-        "headline": "{% if page.title %}{{ page.title }}{% else %}{{ site.title }}{% endif %}",
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": {{ author_name | jsonify }},
+        "url": {{ site.url | append: site.baseurl | append: '/' | jsonify }},
+        "image": {{ site.og_image | jsonify }},
+        "jobTitle": "Ph.D. Candidate, Agricultural Engineering",
+        "affiliation": { "@type": "CollegeOrUniversity", "name": "University of Georgia", "url": "https://www.uga.edu/" },
+        "knowsAbout": ["Agricultural robotics", "Computer vision", "Robotic harvesting", "Deep learning", "Autonomous navigation"],
         {% if sameaslinks != blank %}
-        "sameAs": {{ sameaslinks | jsonify }},
+        "sameAs": {{ sameaslinks | compact | jsonify }},
         {% endif %}
-        "name": "{{ author_name }}",
-        "@context": "https://schema.org"
+        "description": {{ schema_description | jsonify }}
     }
+    {% else %}
+    {
+        "@context": "https://schema.org",
+        "@type": "{% if is_blog_post %}BlogPosting{% else %}WebPage{% endif %}",
+        "author": { "@type": "Person", "name": {{ author_name | jsonify }} },
+        "url": {{ page.url | prepend: site.baseurl | prepend: site.url | jsonify }},
+        "name": {{ page.title | default: author_name | jsonify }},
+        "headline": {{ page.title | default: author_name | jsonify }},
+        "description": {{ schema_description | jsonify }}
+    }
+    {% endif %}
   </script>
 {% endif %}

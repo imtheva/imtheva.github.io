@@ -31,18 +31,49 @@ latest_posts:
   limit: 3 # leave blank to include all the blog posts
 ---
 
-I build **robots that can see well enough to harvest**. I am a Ph.D. candidate in Agricultural Engineering at the University of Georgia, working with **Dr. [Xin Zhang](https://sites.google.com/view/xin-zhang-lab/home)** in the Sensing and Automation in Agri-Systems (SAAS) Lab, where I develop vision-guided autonomous systems for specialty-crop harvesting and food processing — from simulation through field deployment.
+I build **robots that can see well enough to harvest**. I am a Ph.D. candidate in Agricultural Engineering at the University of Georgia, working with **Dr. [Xin Zhang](https://sites.google.com/view/xin-zhang-lab/home)** in the Sensing and Automation in Agri-Systems (SAAS) Lab. My work combines computer vision, robot navigation, and manipulation so that machines can work selectively and gently in real crops.
 
-**I am currently searching for new positions.** My [CV]({{ '/cv/' | relative_url }}) is available here, and I am happy to discuss opportunities in agricultural robotics, computer vision, and autonomous field systems.
+Before my doctoral studies I spent four years as a full-time Lecturer at Uva Wellassa University in Sri Lanka, where I was instructor of record for eight undergraduate courses.
 
-#### Research
+<div class="job-callout">
+  <p><strong>I am seeking tenure-track faculty and postdoctoral positions beginning in 2027</strong> in agricultural robotics, computer vision, and autonomous field systems.</p>
+  <p class="job-links">
+    <a class="job-link job-link-main" href="{{ '/cv/' | relative_url }}">View CV</a>
+    <a class="job-link" href="{{ '/research/' | relative_url }}">Research</a>
+    <a class="job-link" href="{{ '/teaching/' | relative_url }}">Teaching</a>
+    <a class="job-link" href="mailto:theva@uga.edu">Email me</a>
+  </p>
+</div>
 
-- **Autonomous selective harvesting.** I designed and open-sourced [CottonSim](https://github.com/imtheva/CottonSim), a ROS/Gazebo simulator and vision-guided navigation stack for a lightweight robotic cotton picker built on a Clearpath Husky. The perception module reached 85.2% mAP, and the system completed autonomous field traversal at a 100% rate under GPS guidance and 96.7% under map-based guidance.
-- **Field perception benchmarking.** I evaluated deep learning detection and segmentation models for [selective cotton boll localization](https://arxiv.org/abs/2609.19592) under field conditions and validated the selected model on a robotic manipulator. I also built CottonID, a web app that turns field imagery into boll counts, yield estimates, and defoliation-timing recommendations for growers.
-- **Perception for delicate produce.** I built a multi-ripeness blackberry detection pipeline for soft robotic harvesting, benchmarking nine YOLO architectures across a two-season, 1,086-image field dataset acquired in commercial orchards.
-- **Manipulation.** I develop perception-driven manipulator control for a UR5e with dual-side harvesting capability, using stereo vision to plan approaches around occluded targets.
-- **Food-processing automation.** With the USDA-ARS, I applied semantic segmentation to automate the catfish cutting process, reaching 89.2% mIoU with SegFormer-B5.
+{% include profile_facts.liquid %}
 
-Previously I was a Graduate Research Assistant in the Department of Agricultural and Biological Engineering at Mississippi State University, and before that Lecturer at Uva Wellassa University in Sri Lanka, where I was instructor of record for eight undergraduate courses in electronics, embedded systems, and intelligent systems.
+## CottonSim in action
 
-Please [get in touch](mailto:theva@uga.edu) if you would like to talk about agricultural robotics, field perception, or collaboration.
+<figure class="feature-video">
+  <video controls muted loop playsinline preload="none" width="1280" height="720" poster="{{ '/assets/img/projects/project_2/CottonSim-poster.jpg' | relative_url }}" aria-label="CottonSim simulation: a mobile robot driving between cotton rows">
+    <source src="{{ '/assets/video/CottonSim-navigation.mp4' | relative_url }}" type="video/mp4">
+  </video>
+  <figcaption>CottonSim, my open-source simulator: a mobile robot drives itself through a virtual cotton field using GPS. Left, the map it builds and its camera view; right, the field from above. Simulation, shown at 20&times; speed. <a href="{{ '/projects/2_CottonSimulation/' | relative_url }}">About the project</a></figcaption>
+</figure>
+
+## Research
+
+<div class="theme-grid">
+  <a class="theme-card" href="{{ '/research/#field-perception' | relative_url }}">
+    <h3>Field perception</h3>
+    <p>Finding the right fruit or boll in clutter, shade, and changing light.</p>
+  </a>
+  <a class="theme-card" href="{{ '/research/#manipulation' | relative_url }}">
+    <h3>Manipulation</h3>
+    <p>Turning what the camera sees into careful, selective robot motion.</p>
+  </a>
+  <a class="theme-card" href="{{ '/research/#simulation-to-field' | relative_url }}">
+    <h3>Simulation to field</h3>
+    <p>Testing autonomy in virtual crops before the short harvest season.</p>
+  </a>
+</div>
+
+## Service and mentoring
+
+{% include review_totals.liquid %}
+I have completed {{ review_count }} peer reviews for {{ review_journals }} journals, including _Computers and Electronics in Agriculture_, _The International Journal of Robotics Research_, and _Frontiers in Plant Science_. I have mentored six undergraduate and visiting researchers in the SAAS Lab and supervised 15 final-year projects at Uva Wellassa University, twelve of which led to peer-reviewed conference papers. [More on teaching and mentoring]({{ '/teaching/#research-mentoring' | relative_url }}).

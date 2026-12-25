@@ -4,7 +4,7 @@ title: Projects
 permalink: /projects/
 description: A collection of past and current research and projects.
 nav: true
-nav_order: 3
+nav_order: 4
 social: true # includes social icons at the bottom of the page
 display_categories: [Research, Project]
 horizontal: false
