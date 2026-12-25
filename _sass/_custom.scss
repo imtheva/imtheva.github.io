@@ -316,10 +316,10 @@ body[data-theme="dark"] .publications .venue-badge div,
   color: var(--global-bg-color);
 }
 
+// on the home page this grid sits beside the floated portrait
 .profile-facts {
-  clear: both;
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(110px, 1fr));
   gap: 1rem;
   margin: 1.75rem 0;
   padding: 1rem 0;
@@ -349,6 +349,10 @@ body[data-theme="dark"] .publications .venue-badge div,
   dd a {
     color: inherit;
   }
+}
+
+.post article > .clearfix > h2 {
+  clear: both;
 }
 
 .feature-video {
