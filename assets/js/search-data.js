@@ -11,7 +11,7 @@ ninja.data = [{
     },
   },{id: "nav-research",
           title: "Research",
-          description: "Vision-guided robots that can work selectively in real crops, from perception and manipulation to field autonomy.",
+          description: "Artificial intelligence, sensing, and robotics for agricultural production and food processing.",
           section: "Navigation",
           handler: () => {
             window.location.href = "/research/";
