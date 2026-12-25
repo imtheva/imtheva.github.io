@@ -15,7 +15,7 @@ category: Research
 </p>
 
 <figure class="feature-video">
-  <video controls muted loop playsinline preload="none" width="1280" height="720" poster="{{ '/assets/img/projects/project_2/CottonSim-poster.jpg' | relative_url }}" aria-label="CottonSim simulation: a mobile robot driving between cotton rows">
+  <video autoplay muted loop playsinline controls preload="auto" width="1280" height="720" poster="{{ '/assets/img/projects/project_2/CottonSim-poster.jpg' | relative_url }}" aria-label="CottonSim simulation: a mobile robot driving between cotton rows">
     <source src="{{ '/assets/video/CottonSim-navigation.mp4' | relative_url }}" type="video/mp4">
   </video>
   <figcaption>GPS-guided navigation through the virtual cotton field. Left, the map being built and the robot's camera view; right, the field from above. Simulation, shown at 20&times; speed.</figcaption>

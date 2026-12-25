@@ -372,7 +372,7 @@ body[data-theme="dark"] .publications .venue-badge div,
 
 .theme-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr));
   gap: 1rem;
   margin: 1rem 0 2rem;
 }
@@ -406,6 +406,66 @@ body[data-theme="dark"] .publications .venue-badge div,
 /* News and post dates stay readable in the dark theme */
 .news .table {
   color: var(--global-text-color);
+}
+
+/* Small screens */
+@media (max-width: 400px) {
+  .navbar .navbar-brand.title {
+    margin-right: 0.5rem;
+    font-size: 1rem;
+  }
+
+  .post .post-title {
+    font-size: 2rem;
+  }
+}
+
+// on phones the footer would cover a large part of the screen, so let it sit at the end of the page
+@media (max-width: 575.98px), (max-height: 500px) {
+  footer.fixed-bottom {
+    position: static;
+  }
+
+  body.fixed-bottom-footer {
+    padding-bottom: 0;
+  }
+}
+
+@media (max-width: 575.98px) {
+  .repositories .repo {
+    flex: 0 1 auto !important;
+    width: 100%;
+  }
+
+  .repositories .card-title {
+    overflow-wrap: anywhere;
+  }
+
+  // wide tables scroll sideways instead of pushing the page wider than the screen
+  .post article > table {
+    display: block;
+    max-width: 100%;
+    overflow-x: auto;
+  }
+}
+
+// keep the opened menu scrollable when it is taller than the screen
+@media (max-width: 991.98px) {
+  #navbarNav {
+    max-height: calc(100vh - 57px);
+    overflow-y: auto;
+  }
+}
+
+.repositories > * {
+  min-width: 0;
+  max-width: 100%;
+}
+
+.repositories .repo {
+  .card {
+    max-width: 100%;
+  }
 }
 
 /* Make links in running text stand out from the text around them */
