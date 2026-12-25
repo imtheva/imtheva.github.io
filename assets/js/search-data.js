@@ -9,19 +9,26 @@ ninja.data = [{
     handler: () => {
       window.location.href = "/";
     },
-  },{id: "nav-publications",
+  },{id: "nav-research",
+          title: "Research",
+          description: "Vision-guided robots that can work selectively in real crops, from perception and manipulation to field autonomy.",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/research/";
+          },
+        },{id: "nav-publications",
           title: "Publications",
           description: "Publications including journal articles, conference papers, and book chapters, organized by category in reverse chronological order.",
           section: "Navigation",
           handler: () => {
             window.location.href = "/publications/";
           },
-        },{id: "nav-blog",
-          title: "Blog",
-          description: "",
+        },{id: "nav-teaching",
+          title: "Teaching",
+          description: "Four years as a full-time lecturer, eight courses as instructor of record, seven new course modules, and 15 supervised student projects.",
           section: "Navigation",
           handler: () => {
-            window.location.href = "/blog/";
+            window.location.href = "/teaching/";
           },
         },{id: "nav-projects",
           title: "Projects",
@@ -29,13 +36,6 @@ ninja.data = [{
           section: "Navigation",
           handler: () => {
             window.location.href = "/projects/";
-          },
-        },{id: "nav-teaching",
-          title: "Teaching",
-          description: "Instructor of record, course development, laboratory instruction, and research mentoring.",
-          section: "Navigation",
-          handler: () => {
-            window.location.href = "/teaching/";
           },
         },{id: "nav-curriculum-vitae",
           title: "Curriculum Vitae",
@@ -50,6 +50,13 @@ ninja.data = [{
               section: "Dropdown",
               handler: () => {
                 window.location.href = "/news/";
+              },
+            },{id: "dropdown-blog",
+              title: "Blog",
+              description: "",
+              section: "Dropdown",
+              handler: () => {
+                window.location.href = "/blog/";
               },
             },{id: "dropdown-repositories",
               title: "Repositories",
@@ -192,11 +199,17 @@ ninja.data = [{
           section: "News",},{id: "news-award-iipa-announces-2026-retreat-student-competition-winners-3rd-place-at-iipa-retreat-2026",
           title: '🏆 [Award!] IIPA Announces 2026 Retreat Student Competition- Winners ( 3rd Place at...',
           description: "",
+          section: "News",},{id: "news-talk-presented-my-research-at-the-asabe-annual-international-meeting-in-indianapolis-indiana",
+          title: '🎤 [Talk] Presented my research at the ASABE Annual International Meeting in Indianapolis,...',
+          description: "",
           section: "News",},{id: "news-milestone-passed-my-comprehensive-examination-and-advanced-to-ph-d-candidacy-in-agricultural-engineering-at-the-university-of-georgia",
           title: '🎓 [Milestone!] Passed my comprehensive examination and advanced to Ph.D. candidacy in Agricultural...',
           description: "",
           section: "News",},{id: "news-new-preprint-selective-cotton-boll-localization-for-robotic-harvesting-evaluation-of-deep-learning-vision-models-under-field-conditions",
           title: '📄 [New Preprint!] Selective Cotton Boll Localization for Robotic Harvesting: Evaluation of Deep...',
+          description: "",
+          section: "News",},{id: "news-teaching-earned-the-gradteach-certificate-from-the-center-for-teaching-and-learning-university-of-georgia-see-my-teaching-page",
+          title: '🎓 [Teaching] Earned the GradTeach Certificate from the Center for Teaching and Learning,...',
           description: "",
           section: "News",},{id: "projects-medical-instrumentation-system",
           title: 'Medical Instrumentation System',
@@ -205,12 +218,12 @@ ninja.data = [{
               window.location.href = "/projects/1_project/";
             },},{id: "projects-cottonsim",
           title: 'CottonSim',
-          description: "This study proposes a lightweight, small-scale, vision-guided autonomous robotic cotton picker as an alternative in a simulation environment.",
+          description: "An open-source ROS and Gazebo simulator for testing vision-guided robots in a virtual cotton field.",
           section: "Projects",handler: () => {
               window.location.href = "/projects/2_CottonSimulation/";
             },},{id: "projects-blackberry-detection",
           title: 'Blackberry Detection',
-          description: "This study focuses on developing computer vision and deep learning models to identify and classify blackberries by their ripeness stages.",
+          description: "Deep learning models that find blackberries in the orchard and tell ripe fruit from unripe, for soft robotic harvesting.",
           section: "Projects",handler: () => {
               window.location.href = "/projects/3_Blackberry/";
             },},{
