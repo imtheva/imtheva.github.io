@@ -57,7 +57,7 @@ work:
     highlights:
       - "Develop perception-driven manipulator control in ROS and Python to automate cotton picking from both sides of a row; completed field testing with a single ZED 2i stereo camera, a UR5e manipulator, and a custom end-effector, and developed a two-camera control pipeline for dual-side harvesting"
       - "Benchmark 33 YOLO variants (v8–v13) and several segmentation models on a 1,008-image, four-class annotated field dataset to inform model selection for robotic harvesting"
-      - "Developed CottonID, a full-stack web application (Next.js, FastAPI, SQLite) to support cotton-management decisions through boll counts, yield estimates, and defoliation-timing recommendations; currently improving its perception models"
+      - "Developed CottonID, a web application to support cotton-management decisions"
       - "Manage equipment, operations, data infrastructure, and safety within the SAAS Lab to support field experiments and reliable data collection"
       # - "Extending the CottonSim platform toward simulation-to-field transfer"
 
@@ -278,7 +278,7 @@ projects:
     endDate: "9999"
     description: "Open tools and datasets released from the SAAS Lab research."
     highlights:
-      - "CottonID (2026): web application for cotton boll detection, yield estimation, and defoliation-timing decision support (Next.js, FastAPI, RF-DETR/YOLO)"
+      - "CottonID (2026): web application to support cotton-management decisions"
       - "CottonSim (2025): open-source ROS/Gazebo simulator and vision-guided navigation stack — github.com/imtheva/CottonSim"
       - "Multi-Ripeness Blackberry (2025): detection models and annotated field dataset (1,086 images, three ripeness classes) — github.com/Zhanglab-abe/Multi-Ripeness_Blackberry"
       - "CottonBoll Harvest (2026): code and trained models for the selective cotton boll localization manuscript; repository private during manuscript preparation, public release planned upon publication (github.com/imtheva/CottonBoll_Harvest)"
