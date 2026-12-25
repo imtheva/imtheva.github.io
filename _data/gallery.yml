@@ -3,6 +3,22 @@
 # Example image location: assets/img/gallery/2025/field_test_01.jpg
 
 - year: 2026
+  month: 12
+  path: assets/img/gallery/2026/Pascagoula_2026/Pascagoula_1.jpg
+  width: 1024
+  height: 768
+  section: "Data Collection at Pascagoula, Mississippi"
+  alt: "Three team members giving a thumbs up behind a conveyor used for data collection in Pascagoula, Mississippi"
+
+- year: 2026
+  month: 12
+  path: assets/img/gallery/2026/Pascagoula_2026/Pascagoula_2.jpg
+  width: 1024
+  height: 768
+  section: "Data Collection at Pascagoula, Mississippi"
+  alt: "Two team members beside the data collection conveyor in Pascagoula, Mississippi"
+
+- year: 2026
   month: 10
   path: assets/img/gallery/2026/Proposal_Defense/IMG_7897.JPG
   width: 5712
